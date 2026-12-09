@@ -35,9 +35,9 @@ http_archive(
 
 http_archive(
     name = "com_google_protobuf",
-    sha256 = "7c3ebd7aaedd86fa5dc479a0fda803f602caaf78d8aff7ce83b89e1b8ae7442a",
-    strip_prefix = "protobuf-28.3",
-    url = "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v28.3.tar.gz",
+    sha256 = "4183b5142e70e8be782db7dcb63b97b6ae2e7583800d850c50d11d40ddf0f58f",
+    strip_prefix = "protobuf-37.0",
+    url = "https://github.com/protocolbuffers/protobuf/archive/refs/tags/v37.0.tar.gz",
 )
 
 http_archive(
