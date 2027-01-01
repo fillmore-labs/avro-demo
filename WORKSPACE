@@ -49,9 +49,9 @@ http_archive(
 
 http_archive(
     name = "io_bazel_rules_scala",
-    sha256 = "a9f3e9822b0703e526a3a9a4f84b66210a42e8e3c400eb76ae7188bb5fc75a11",
-    strip_prefix = "rules_scala-670b7eeb89062dc105998ba1ec5aa2cfe40c3ece",
-    url = "https://github.com/bazelbuild/rules_scala/archive/670b7eeb89062dc105998ba1ec5aa2cfe40c3ece.tar.gz",
+    sha256 = "7564ba59d1363eece553e6e2e36253b3dfd0dcd71837524fcf43b15f073dee46",
+    strip_prefix = "rules_scala-dd0d65f40468b689e3e90ab4fcddef6821f75b04",
+    url = "https://github.com/bazelbuild/rules_scala/archive/dd0d65f40468b689e3e90ab4fcddef6821f75b04.tar.gz",
 )
 
 http_archive(
